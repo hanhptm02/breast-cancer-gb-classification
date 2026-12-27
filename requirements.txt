@@ -1,0 +1,7 @@
+# Thư viện xử lý dữ liệu và Machine Learning (Data & ML libraries)
+scikit-learn==1.9.1
+pandas==3.1.1
+matplotlib==3.11.2
+
+# Môi trường chạy Jupyter Notebook (Notebook environment)
+jupyter
